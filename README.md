@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/header.svg" alt="Zytheus — cybersecurity student" width="100%">
+  <img src="assets/hero.svg" alt="Zytheus pixel game world: a hero on a hoverboard zapping malware bugs over a neon city" width="100%">
 </div>
 
 <p align="center">
@@ -8,6 +8,8 @@
   <img src="https://img.shields.io/badge/currently-securing%20web%20apps-58a6ff?style=flat-square" alt="Currently securing web apps">
   <a href="#-play-a-game-with-me"><img src="https://img.shields.io/badge/🎮-play%20tic--tac--toe-a371f7?style=flat-square" alt="Play tic-tac-toe"></a>
 </p>
+
+<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 
 ## 🧑‍💻 About me
 
@@ -65,6 +67,8 @@ whoami:
 |:--|:--|
 | **📦 ParcelTrack Lite** <br><sub>CakePHP 5 · PHP 8.2 · PHPUnit<br>team of 3 · private repo</sub> | A secure parcel-tracking web app for a courier case study (Secure Software Development). I own the delivery-update and admin-dashboard module: built issue by issue with branches and reviewed pull requests, keeping the project's **324 PHPUnit tests** green, then verified with 12 security test cases. |
 
+<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
+
 ## 📊 Activity
 
 <p align="center">
@@ -113,28 +117,16 @@ My contribution graph, played as retro games. They refresh automatically twice a
 </picture>
 </details>
 
+<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
+
 ## 🎮 Play a game with me
 
 Beat my bot at Tic-Tac-Toe. Click a square: GitHub opens a new issue, you press **Create**, and a GitHub Action plays the bot's reply and updates this board in about a minute.
 
 <!-- TTT:START -->
-<div align="center">
-
-**A fresh board. You play ❌ and go first — click any square.**
-
-<table>
-<tr><td><a href="https://github.com/zairil75/zairil75/issues/new?title=ttt%7Cmove%7C0&body=Just%20press%20Create.%20The%20bot%20replies%20in%20about%20a%20minute." title="Play A1"><img src="assets/ttt/empty.svg" width="72" alt="A1"></a></td><td><a href="https://github.com/zairil75/zairil75/issues/new?title=ttt%7Cmove%7C1&body=Just%20press%20Create.%20The%20bot%20replies%20in%20about%20a%20minute." title="Play B1"><img src="assets/ttt/empty.svg" width="72" alt="B1"></a></td><td><a href="https://github.com/zairil75/zairil75/issues/new?title=ttt%7Cmove%7C2&body=Just%20press%20Create.%20The%20bot%20replies%20in%20about%20a%20minute." title="Play C1"><img src="assets/ttt/empty.svg" width="72" alt="C1"></a></td></tr>
-<tr><td><a href="https://github.com/zairil75/zairil75/issues/new?title=ttt%7Cmove%7C3&body=Just%20press%20Create.%20The%20bot%20replies%20in%20about%20a%20minute." title="Play A2"><img src="assets/ttt/empty.svg" width="72" alt="A2"></a></td><td><a href="https://github.com/zairil75/zairil75/issues/new?title=ttt%7Cmove%7C4&body=Just%20press%20Create.%20The%20bot%20replies%20in%20about%20a%20minute." title="Play B2"><img src="assets/ttt/empty.svg" width="72" alt="B2"></a></td><td><a href="https://github.com/zairil75/zairil75/issues/new?title=ttt%7Cmove%7C5&body=Just%20press%20Create.%20The%20bot%20replies%20in%20about%20a%20minute." title="Play C2"><img src="assets/ttt/empty.svg" width="72" alt="C2"></a></td></tr>
-<tr><td><a href="https://github.com/zairil75/zairil75/issues/new?title=ttt%7Cmove%7C6&body=Just%20press%20Create.%20The%20bot%20replies%20in%20about%20a%20minute." title="Play A3"><img src="assets/ttt/empty.svg" width="72" alt="A3"></a></td><td><a href="https://github.com/zairil75/zairil75/issues/new?title=ttt%7Cmove%7C7&body=Just%20press%20Create.%20The%20bot%20replies%20in%20about%20a%20minute." title="Play B3"><img src="assets/ttt/empty.svg" width="72" alt="B3"></a></td><td><a href="https://github.com/zairil75/zairil75/issues/new?title=ttt%7Cmove%7C8&body=Just%20press%20Create.%20The%20bot%20replies%20in%20about%20a%20minute." title="Play C3"><img src="assets/ttt/empty.svg" width="72" alt="C3"></a></td></tr>
-</table>
-
-<sub>🎮 0 games played · 🧑 humans won 0 · 🤖 bot won 0 · 🤝 0 draws</sub>
-
-</div>
-
 <!-- TTT:END -->
 
----
+<p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 
 <div align="center">
   <img src="assets/footer.svg" alt="Thanks for stopping by" width="100%">
