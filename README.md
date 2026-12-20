@@ -118,6 +118,20 @@ My contribution graph, played as retro games. They refresh automatically twice a
 Beat my bot at Tic-Tac-Toe. Click a square: GitHub opens a new issue, you press **Create**, and a GitHub Action plays the bot's reply and updates this board in about a minute.
 
 <!-- TTT:START -->
+<div align="center">
+
+**A fresh board. You play ❌ and go first — click any square.**
+
+<table>
+<tr><td><a href="https://github.com/zairil75/zairil75/issues/new?title=ttt%7Cmove%7C0&body=Just%20press%20Create.%20The%20bot%20replies%20in%20about%20a%20minute." title="Play A1"><img src="assets/ttt/empty.svg" width="72" alt="A1"></a></td><td><a href="https://github.com/zairil75/zairil75/issues/new?title=ttt%7Cmove%7C1&body=Just%20press%20Create.%20The%20bot%20replies%20in%20about%20a%20minute." title="Play B1"><img src="assets/ttt/empty.svg" width="72" alt="B1"></a></td><td><a href="https://github.com/zairil75/zairil75/issues/new?title=ttt%7Cmove%7C2&body=Just%20press%20Create.%20The%20bot%20replies%20in%20about%20a%20minute." title="Play C1"><img src="assets/ttt/empty.svg" width="72" alt="C1"></a></td></tr>
+<tr><td><a href="https://github.com/zairil75/zairil75/issues/new?title=ttt%7Cmove%7C3&body=Just%20press%20Create.%20The%20bot%20replies%20in%20about%20a%20minute." title="Play A2"><img src="assets/ttt/empty.svg" width="72" alt="A2"></a></td><td><a href="https://github.com/zairil75/zairil75/issues/new?title=ttt%7Cmove%7C4&body=Just%20press%20Create.%20The%20bot%20replies%20in%20about%20a%20minute." title="Play B2"><img src="assets/ttt/empty.svg" width="72" alt="B2"></a></td><td><a href="https://github.com/zairil75/zairil75/issues/new?title=ttt%7Cmove%7C5&body=Just%20press%20Create.%20The%20bot%20replies%20in%20about%20a%20minute." title="Play C2"><img src="assets/ttt/empty.svg" width="72" alt="C2"></a></td></tr>
+<tr><td><a href="https://github.com/zairil75/zairil75/issues/new?title=ttt%7Cmove%7C6&body=Just%20press%20Create.%20The%20bot%20replies%20in%20about%20a%20minute." title="Play A3"><img src="assets/ttt/empty.svg" width="72" alt="A3"></a></td><td><a href="https://github.com/zairil75/zairil75/issues/new?title=ttt%7Cmove%7C7&body=Just%20press%20Create.%20The%20bot%20replies%20in%20about%20a%20minute." title="Play B3"><img src="assets/ttt/empty.svg" width="72" alt="B3"></a></td><td><a href="https://github.com/zairil75/zairil75/issues/new?title=ttt%7Cmove%7C8&body=Just%20press%20Create.%20The%20bot%20replies%20in%20about%20a%20minute." title="Play C3"><img src="assets/ttt/empty.svg" width="72" alt="C3"></a></td></tr>
+</table>
+
+<sub>🎮 0 games played · 🧑 humans won 0 · 🤖 bot won 0 · 🤝 0 draws</sub>
+
+</div>
+
 <!-- TTT:END -->
 
 ---
