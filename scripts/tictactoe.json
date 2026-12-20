@@ -1,6 +1,6 @@
 {
   "board": [
-    "",
+    "X",
     "X",
     "",
     "",
@@ -8,9 +8,9 @@
     "",
     "",
     "",
-    ""
+    "O"
   ],
-  "moves": 2,
+  "moves": 4,
   "players": [
     "zairil75"
   ],
@@ -22,6 +22,11 @@
   },
   "leaderboard": {},
   "recent": [
+    {
+      "player": "zairil75",
+      "move": "A1",
+      "reply": "\u2b55 C3"
+    },
     {
       "player": "zairil75",
       "move": "B1",
