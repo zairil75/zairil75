@@ -1,17 +1,19 @@
 {
   "board": [
     "",
+    "X",
     "",
     "",
-    "",
-    "",
+    "O",
     "",
     "",
     "",
     ""
   ],
-  "moves": 0,
-  "players": [],
+  "moves": 2,
+  "players": [
+    "zairil75"
+  ],
   "stats": {
     "games": 0,
     "human_wins": 0,
@@ -19,6 +21,12 @@
     "draws": 0
   },
   "leaderboard": {},
-  "recent": [],
+  "recent": [
+    {
+      "player": "zairil75",
+      "move": "B1",
+      "reply": "\u2b55 B2"
+    }
+  ],
   "last_game": null
 }
