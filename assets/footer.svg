@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" viewBox="0 0 1200 90" role="img" aria-label="Thanks for visiting">
+<style>
+  .t { font: 500 20px 'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace; fill: #e6edf3; }
+  .p { font: 500 20px 'JetBrains Mono','Fira Code','Cascadia Code',Consolas,'Courier New',monospace; fill: #3fb950; }
+  .c { animation: blink 1s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+  .wave { fill: none; stroke: #3fb950; stroke-opacity: .35; stroke-width: 2; stroke-dasharray: 6 10; animation: flow 4s linear infinite; }
+  @keyframes flow { to { stroke-dashoffset: -160; } }
+</style>
+<rect x=".5" y=".5" width="1199" height="89" rx="14" fill="#0d1117" stroke="#30363d"/>
+<path class="wave" d="M20 70 Q 160 40 300 70 T 580 70 T 860 70 T 1180 70"/>
+<text x="40" y="44" class="p">zytheus@github:~$</text>
+<text x="262" y="44" class="t">echo "thanks for stopping by — stay secure 🔒"</text>
+<rect x="826" y="28" width="12" height="20" fill="#3fb950" class="c"/>
+</svg>
