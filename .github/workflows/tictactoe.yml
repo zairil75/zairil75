@@ -1,0 +1,73 @@
+name: Tic-Tac-Toe
+
+# Visitors play by opening an issue titled `ttt|move|<0-8>` from the README.
+# The issue title and author are untrusted input: they reach the script only
+# through environment variables (never interpolated into shell), and the
+# script validates both with strict patterns.
+on:
+  issues:
+    types: [opened]
+  workflow_dispatch: # redraws the board
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/tictactoe.yml"
+      - "scripts/tictactoe.py"
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: tictactoe
+  cancel-in-progress: false
+
+jobs:
+  play:
+    if: github.event_name != 'issues' || startsWith(github.event.issue.title, 'ttt|')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+
+      - name: Play the move
+        if: github.event_name == 'issues'
+        env:
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_AUTHOR: ${{ github.event.issue.user.login }}
+          REPO: ${{ github.repository }}
+          REPLY_FILE: ${{ runner.temp }}/reply.md
+        run: python3 scripts/tictactoe.py
+
+      - name: Redraw the board
+        if: github.event_name != 'issues'
+        env:
+          REPO: ${{ github.repository }}
+        run: python3 scripts/tictactoe.py --render
+
+      - name: Commit the new board
+        env:
+          EVENT: ${{ github.event_name }}
+          NUMBER: ${{ github.event.issue.number }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md scripts/tictactoe.json
+          if git diff --cached --quiet; then exit 0; fi
+          if [ "$EVENT" = "issues" ]; then msg="Tic-Tac-Toe move from issue #${NUMBER}"; else msg="Redraw the Tic-Tac-Toe board"; fi
+          git commit -q -m "$msg"
+          for attempt in 1 2 3; do
+            git pull -q --rebase && git push -q && exit 0
+            sleep 5
+          done
+          exit 1
+
+      - name: Reply and close the issue
+        if: github.event_name == 'issues'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ github.event.issue.number }}
+          REPLY_FILE: ${{ runner.temp }}/reply.md
+        run: |
+          gh issue comment "$NUMBER" --repo "$GITHUB_REPOSITORY" --body-file "$REPLY_FILE"
+          gh issue close "$NUMBER" --repo "$GITHUB_REPOSITORY"
