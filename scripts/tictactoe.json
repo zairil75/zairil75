@@ -1,0 +1,24 @@
+{
+  "board": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "moves": 0,
+  "players": [],
+  "stats": {
+    "games": 0,
+    "human_wins": 0,
+    "bot_wins": 0,
+    "draws": 0
+  },
+  "leaderboard": {},
+  "recent": [],
+  "last_game": null
+}
