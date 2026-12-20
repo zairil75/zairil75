@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="24" viewBox="0 0 320 6" shape-rendering="crispEdges" role="img" aria-label="divider">
+<defs><pattern id="d" width="4" height="1" patternUnits="userSpaceOnUse"><rect width="2" height="1" fill="#a371f7"/></pattern></defs>
+<style>
+.run{animation:run 5s steps(180) infinite}
+@keyframes run{from{transform:translateX(-20px)}to{transform:translateX(340px)}}
+.p{animation:p 1.6s steps(2) infinite}
+@keyframes p{50%{opacity:.25}}
+</style>
+<rect y="3" width="320" height="1" fill="url(#d)" opacity=".45"/>
+<path d="M0 2h2v3h-2zM318 2h2v3h-2z" fill="#58a6ff" class="p"/>
+<g class="run"><rect x="-12" y="2" width="2" height="3" fill="#3fb950" opacity=".16"/><rect x="-10" y="2" width="2" height="3" fill="#3fb950" opacity=".3"/><rect x="-8" y="2" width="2" height="3" fill="#3fb950" opacity=".44"/><rect x="-6" y="2" width="2" height="3" fill="#3fb950" opacity=".58"/><rect x="-4" y="2" width="2" height="3" fill="#3fb950" opacity=".72"/><rect x="-2" y="2" width="2" height="3" fill="#3fb950" opacity=".86"/><rect x="0" y="2" width="2" height="3" fill="#3fb950"/><rect x="2" y="1" width="3" height="5" fill="#7ee787"/><rect x="3" y="2" width="1" height="1" fill="#f0f6fc"/></g>
+</svg>
