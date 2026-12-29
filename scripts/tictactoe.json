@@ -1,27 +1,32 @@
 {
   "board": [
-    "X",
-    "X",
-    "",
-    "",
-    "O",
     "",
     "",
     "",
-    "O"
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
   ],
-  "moves": 4,
-  "players": [
-    "zairil75"
-  ],
+  "moves": 0,
+  "players": [],
   "stats": {
-    "games": 0,
-    "human_wins": 0,
+    "games": 1,
+    "human_wins": 1,
     "bot_wins": 0,
     "draws": 0
   },
-  "leaderboard": {},
+  "leaderboard": {
+    "zairil75": 1
+  },
   "recent": [
+    {
+      "player": "zairil75",
+      "move": "C1",
+      "reply": "\u2014"
+    },
     {
       "player": "zairil75",
       "move": "A1",
@@ -33,5 +38,5 @@
       "reply": "\u2b55 B2"
     }
   ],
-  "last_game": null
+  "last_game": "\ud83c\udf89 [@zairil75](https://github.com/zairil75) beat the bot!"
 }
