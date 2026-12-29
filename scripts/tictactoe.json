@@ -2,16 +2,18 @@
   "board": [
     "",
     "",
+    "X",
     "",
-    "",
-    "",
+    "O",
     "",
     "",
     "",
     ""
   ],
-  "moves": 0,
-  "players": [],
+  "moves": 2,
+  "players": [
+    "zairil75"
+  ],
   "stats": {
     "games": 1,
     "human_wins": 1,
@@ -22,6 +24,11 @@
     "zairil75": 1
   },
   "recent": [
+    {
+      "player": "zairil75",
+      "move": "C1",
+      "reply": "\u2b55 B2"
+    },
     {
       "player": "zairil75",
       "move": "C1",
